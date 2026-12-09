@@ -1,6 +1,6 @@
 cask "waveproof" do
-  version "2.0.1"
-  sha256 "4b9215a607e1724de8d1d519152338434a370576d5beb0cfc387dafc594b3fab"
+  version "2.0.2"
+  sha256 "44ed843fa6e06185e4d5f1225b83c4820366ad251ea2babe774ffa20b8d269f7"
 
   url "https://github.com/AliDadfar09/WaveProof/releases/download/v#{version}/WaveProof.dmg"
   name "WaveProof"
